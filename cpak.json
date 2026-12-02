@@ -4,7 +4,7 @@
   "name": "Lutris",
   "description": "Install and organize games from different stores and sources.",
   "version": "0.5.22",
-  "image": "ghcr.io/containerpak/lutris@sha256:1d026294923c6c3f3dc68e02e6524c9fb54ef48da16b5c9803ed556dad368ca5",
+  "image": "ghcr.io/containerpak/lutris@sha256:39b8cbf1d60dafce33a5b440f8e1a17b0b3fa8de2ec5bf763efaa928d944055c",
   "binaries": [
     "/usr/games/lutris"
   ],
